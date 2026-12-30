@@ -453,8 +453,8 @@ a.simple__title:hover { color: var(--accent); }
   .thumb { max-width: 460px; justify-self: start; }
   .cover__big { font-size: 2.2rem; }
   .pub { grid-template-columns: minmax(0, 1fr); gap: 2px; }
-  .contact__actions .btn { flex: 1 1 0; }
-  .contact__actions .btn--primary { flex-basis: 100%; }
+  .contact__actions .btn { flex: 1 1 calc(50% - 5px); }
+  .block__head { flex-wrap: wrap; }
 }
 
 /* ---------- Motion & print ---------- */
