@@ -129,5 +129,15 @@
     ['pointerenter', 'focus', 'touchstart', 'click'].forEach(function (ev) { a.addEventListener(ev, arm, { passive: true }); });
   });
 
+  /* ---------- research video: still for reduced motion, controls if autoplay is blocked ---------- */
+  $$('[data-research-video]').forEach(function (v) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      v.removeAttribute('autoplay'); v.pause(); v.controls = true;
+      return;
+    }
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { v.controls = true; });
+  });
+
   $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
