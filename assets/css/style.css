@@ -280,6 +280,12 @@ sup { font-size: .7em; line-height: 0; }
 .block__note { font-family: var(--font-mono); font-size: 12px; color: var(--faint); white-space: nowrap; margin-bottom: 22px; }
 
 
+/* ---------- Current research ---------- */
+.research__title { margin: -6px 0 18px; font-family: var(--font-serif); font-size: clamp(1.4rem, 2.6vw, 1.75rem); line-height: 1.25; color: var(--text); text-wrap: balance; }
+.research__media { margin: 0; }
+.research__video { display: block; width: 100%; height: auto; border-radius: 14px; background: #0b1b3d; box-shadow: 0 0 0 1px var(--line), var(--shadow); }
+.research__caption { margin-top: 10px; font-size: 13.5px; line-height: 1.5; color: var(--faint); }
+
 /* ---------- Publications ---------- */
 /* Figure column width, and the tallest a figure may get (portrait figures shrink to fit) */
 .papers { --thumb-w: 320px; --thumb-h: 260px; }
