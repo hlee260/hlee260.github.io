@@ -281,7 +281,8 @@ sup { font-size: .7em; line-height: 0; }
 
 
 /* ---------- Current research ---------- */
-.research__title { margin: -6px 0 18px; font-family: var(--font-serif); font-size: clamp(1.4rem, 2.6vw, 1.75rem); line-height: 1.25; color: var(--text); text-wrap: balance; }
+.research__title { margin: -6px 0 8px; font-family: var(--font-serif); font-size: clamp(1.4rem, 2.6vw, 1.75rem); line-height: 1.25; color: var(--text); text-wrap: balance; }
+.research__desc { max-width: 44em; margin-bottom: 20px; font-size: 1.04rem; color: var(--muted); text-wrap: pretty; }
 .research__media { margin: 0; }
 .research__video { display: block; width: 100%; height: auto; border-radius: 14px; background: #0b1b3d; box-shadow: 0 0 0 1px var(--line), var(--shadow); }
 .research__caption { margin-top: 10px; font-size: 13.5px; line-height: 1.5; color: var(--faint); }
