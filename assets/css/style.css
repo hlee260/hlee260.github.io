@@ -287,6 +287,7 @@ sup { font-size: .7em; line-height: 0; }
 .research__caption { margin-top: 8px; font-size: 11.5px; line-height: 1.4; color: var(--faint); text-wrap: pretty; }
 .research__title { margin-bottom: 8px; font-family: var(--font-serif); font-size: clamp(1.35rem, 2.4vw, 1.65rem); line-height: 1.25; color: var(--text); text-wrap: balance; }
 .research__desc { font-size: 1.04rem; color: var(--muted); text-wrap: pretty; }
+.research__desc + .research__desc { margin-top: 10px; }
 
 /* ---------- Publications ---------- */
 /* Figure column width, and the tallest a figure may get (portrait figures shrink to fit) */
