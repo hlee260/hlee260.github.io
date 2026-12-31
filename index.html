@@ -24,7 +24,7 @@
   <link rel="preload" href="assets/fonts/instrument-serif-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-sans-400.woff" as="font" type="font/woff" crossorigin>
   <!-- Change ?v= whenever style.css or main.js changes, so browsers fetch the new file instead of a saved copy -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261230">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231">
 
   <script>
     (function () {
@@ -180,9 +180,10 @@
       <h2 class="h2" id="research-title" data-reveal>Current research</h2>
       <div class="research" data-reveal>
         <figure class="research__media">
-          <video class="research__video" width="720" height="496" autoplay muted loop playsinline preload="metadata" poster="assets/research/aptamer-3d-poster.webp?v=2" aria-label="Rotating 3D structure of an RNA designed to bind cyclic di-GMP" data-research-video>
-            <source src="assets/research/aptamer-3d.mp4?v=2" type="video/mp4">
-          </video>
+          <picture>
+            <source srcset="assets/research/aptamer-3d-poster.webp?v=2" media="(prefers-reduced-motion: reduce)">
+            <img class="research__anim" src="assets/research/aptamer-3d.gif?v=1" width="480" height="330" alt="Rotating 3D structure of an RNA designed to bind cyclic di-GMP" decoding="async">
+          </picture>
         </figure>
         <div class="research__body">
           <p class="research__title"><i>De novo</i> design of aptamers using deep learning</p>
@@ -507,6 +508,6 @@
     <button class="icon-btn lightbox__close" type="button" aria-label="Close" data-lightbox-close><svg class="i"><use href="#i-close"/></svg></button>
   </div>
 
-  <script src="assets/js/main.js?v=20261230" defer></script>
+  <script src="assets/js/main.js?v=20261231" defer></script>
 </body>
 </html>
